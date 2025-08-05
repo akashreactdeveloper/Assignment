@@ -1,0 +1,4 @@
+my-app/node_modules/
+my-app/.env
+my-server/node_modules/
+my-server/.env
